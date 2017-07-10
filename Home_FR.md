@@ -1,5 +1,5 @@
 # H5PP - HTML5 Package Python 
-_-> [English version](https://github.com/DrClockwork/H5PP/wiki/Home_EN)_
+_-> [English version](https://github.com/DrClockwork/H5PP/wiki/Home)_
 ## Sommaire
 ### Installation et configuration
 * [Installer H5PP](https://github.com/DrClockwork/H5PP/wiki/Setup_FR#nouveau-projet) (A partir d'un nouveau projet)

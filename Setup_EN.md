@@ -99,10 +99,8 @@ INSTALLED_APPS = [
 ]
 ```
 Next, add these variables (preferably at the end of your file, but you can group them where you want) : 
-```python
-H5P_VERSION = '7.x'                                               
+```python                                       
 H5P_DEV_MODE = 0
-H5P_PATH = os.path.join(BASE_DIR, 'h5pp/static/h5p')
 H5P_URL = '/h5p/'
 H5P_SAVE = 30
 H5P_EXPORT = '/exports/'

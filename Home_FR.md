@@ -2,8 +2,8 @@
 _-> [English version](https://github.com/DrClockwork/H5PP/wiki/Home)_
 ## Sommaire
 ### Installation et configuration
-* [Installer H5PP](https://github.com/DrClockwork/H5PP/wiki/Setup_FR#nouveau-projet) (A partir d'un nouveau projet)
-* [Installer H5PP](https://github.com/DrClockwork/H5PP/wiki/Setup_FR#installation-du-plugin) (Sur un projet existant)
+* [Installer H5PP](https://github.com/DrClockwork/H5PP/wiki/Setup_FR) (A partir d'un nouveau projet)
+* [Installer H5PP](https://github.com/DrClockwork/H5PP/wiki/Setup_FR#sur-un-projet-existant) (Sur un projet existant)
 * [Utiliser H5PP](https://github.com/DrClockwork/H5PP/wiki/Howto_FR)
 ### Informations techniques
 * [Base de données et variables](https://github.com/DrClockwork/H5PP/wiki/About_FR)

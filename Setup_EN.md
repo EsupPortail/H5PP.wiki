@@ -125,3 +125,32 @@ urlpatterns = [
 
 If not already done. Make a _'media'_ directory to the root of your Django project (where is the file _manage.py_). 
 ### III. Run the plugin
+**A. Database migration**
+
+Now it is necessary to prepare the database of the plugin. Just start a migration : 
+```python
+python manage.py migrate
+```
+9 tables had to be created by the migration :
+h5p_libraries, h5p_content, h5p_libraries_libraries, h5p_libraries_languages, h5p_counters, h5p_points, h5p_content_user_data, h5p_contents_libraries and h5p_events.
+  
+**B. Install the h5p libraries**
+
+To test the correct installation of the plugin launch the development server of your project : 
+```python
+python manage.py runserver
+```
+Try to access to the homepage of the plugin : http://localhost:8000/h5p/home.
+
+At this step the installation of the plugin is technically finished. But no content type is yet installed.
+
+After accessing the site go to the _'Libraries'_ page and upload a H5P package : [Last release of H5P](https://h5p.org/sites/default/files/official-h5p-release-20170301.h5p).
+
+If the installation of the H5P package is successfully completed you must have a list of the types of content available.
+
+
+***
+
+H5PP is now installed and usable !
+
+

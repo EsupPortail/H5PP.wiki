@@ -109,7 +109,7 @@ H5P_EXPORT = '/exports/'
 H5P_LANGUAGE = 'en'
 BASE_URL = 'http://localhost:8000' # Hostname of your server
 ```
-> The explanation of these different variables can be found later in this documentation : [Variables](https://github.com/DrClockwork/H5PP/wiki/Setup_EN#settings-variables).
+> The explanation of these different variables can be found later in this documentation : [Variables](https://github.com/DrClockwork/H5PP/wiki/About_EN).
 >
 > The variables initialized as above allow H5PP to work with a local server on port 8000.
 

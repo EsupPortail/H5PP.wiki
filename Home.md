@@ -9,9 +9,6 @@ _-> [Version Française](https://github.com/DrClockwork/H5PP/wiki/Home_FR)_
 ### Technical informations
 * [Database and variables](https://github.com/DrClockwork/H5PP/wiki/About_EN)
 ### Contributing guidelines
-* [Bugfix](https://github.com/DrClockwork/H5PP/wiki/Bugfix_EN)
-* [Adapt a new feature](https://github.com/DrClockwork/H5PP/wiki/Adapt_EN)
-* [Create a new feature](https://github.com/DrClockwork/H5PP/wiki/Create_EN)
-* [Translation](https://github.com/DrClockwork/H5PP/wiki/Translation_EN)
+* [How to contribute](https://github.com/DrClockwork/H5PP/wiki/Contribute_EN)
 
  

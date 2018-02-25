@@ -25,7 +25,7 @@ Don't forget to install pip for Python. This will allow you to install or uninst
 
 H5PP use the last major version of Django (1.8.x). 
 
-You are therefore free to install any version of Django if it is >= 1.8.0 : [Installation tutorial for Django](https://docs.djangoproject.com/en/1.11/topics/install/).
+You are therefore free to install any version of Django if it is == 1.8.0 : [Installation tutorial for Django](https://docs.djangoproject.com/en/1.8/topics/install/). Compatibility with Django > 1.8.0 will arrive soon.
 
 ### II. Start a new project
 When you have Django installed, create a new project to the location of your choice : 
